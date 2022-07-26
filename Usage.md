@@ -8,7 +8,7 @@
 5. After the model's loading has been completed, use the `Get model list` function to check if your model is in the database and flagged as `ready`.
 6. Use the `generate` function to test the model. Make sure to set the correct values for the `model` you have loaded, as well as add some text that you want the bot to reply to in the `prompt` value. Remove the 'soft_prompt' field, as otherwise it will give you an error unless you load a soft prompt through the ``/api/v1/softprompts/upload`` endpoint. If you received an HTTP response with the `output` field, congratulations! You've correctly set up the backend. 
 
-##Common Errors 
+## Common Errors 
 1. Not Authorized: You just need to login with your generated username or password, or register one accordingly. 
 2. 400 Bad Request: "Detail: 'Not approved'". You've successfully authenticated, but you left the ``permission_level`` field at 0. You'll need to register a new username with this field set to a value greater than 0. 
 3. 400 Bad Request: "Could not generate model! API Key not found...". This is a red herring, which can mean anything from misspelling the model, the model being taken down, or even putting an incorrect value in the ``device`` field in the load model endpoint. Generally, the middle or end of the error message will have more detailed information. 
